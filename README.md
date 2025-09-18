@@ -522,3 +522,4 @@ CMD ["npm", "start"]
 4. **Multi-language Support**: Extend to other languages
 5. **Advanced RAG**: Implement re-ranking and query expansion
 6. **WebSocket Optimization**: Improve real-time performance
+# Rag_Chatbot
